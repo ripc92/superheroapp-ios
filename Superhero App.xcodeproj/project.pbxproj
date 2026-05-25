@@ -1,0 +1,638 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F40115652FBE443100739D6B /* GeneratedSecrets.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40115662FBE443100739D6B /* GeneratedSecrets.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F40115372FBE443100739D6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F401151F2FBE443000739D6B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F40115262FBE443000739D6B;
+			remoteInfo = "Superhero App";
+		};
+		F40115412FBE443100739D6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F401151F2FBE443000739D6B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F40115262FBE443000739D6B;
+			remoteInfo = "Superhero App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F40115272FBE443000739D6B /* Superhero App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Superhero App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F40115362FBE443100739D6B /* Superhero AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Superhero AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F40115402FBE443100739D6B /* Superhero AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Superhero AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F40115602FBE443100739D6B /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shared.xcconfig; sourceTree = "<group>"; };
+		F40115632FBE443100739D6B /* Secrets.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig.example; sourceTree = "<group>"; };
+		F40115662FBE443100739D6B /* GeneratedSecrets.swift */ = {isa = PBXFileReference; explicitFileType = sourcecode.swift; includeInIndex = 0; path = GeneratedSecrets.swift; sourceTree = DERIVED_FILE_DIR; };
+		F4011C462FBF7A4500739D6B /* Superhero-App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Superhero-App-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F40115292FBE443000739D6B /* Superhero App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Superhero App";
+			sourceTree = "<group>";
+		};
+		F40115392FBE443100739D6B /* Superhero AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Superhero AppTests";
+			sourceTree = "<group>";
+		};
+		F40115432FBE443100739D6B /* Superhero AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Superhero AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F40115242FBE443000739D6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F40115332FBE443100739D6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F401153D2FBE443100739D6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F401151E2FBE443000739D6B = {
+			isa = PBXGroup;
+			children = (
+				F40115612FBE443100739D6B /* Config */,
+				F40115292FBE443000739D6B /* Superhero App */,
+				F40115392FBE443100739D6B /* Superhero AppTests */,
+				F40115432FBE443100739D6B /* Superhero AppUITests */,
+				F40115282FBE443000739D6B /* Products */,
+				F4011C452FBF7A4500739D6B /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		F40115282FBE443000739D6B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F40115272FBE443000739D6B /* Superhero App.app */,
+				F40115362FBE443100739D6B /* Superhero AppTests.xctest */,
+				F40115402FBE443100739D6B /* Superhero AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F40115612FBE443100739D6B /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				F40115602FBE443100739D6B /* Shared.xcconfig */,
+				F40115632FBE443100739D6B /* Secrets.xcconfig.example */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		F4011C452FBF7A4500739D6B /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				F40115662FBE443100739D6B /* GeneratedSecrets.swift */,
+				F4011C462FBF7A4500739D6B /* Superhero-App-Info.plist */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F40115262FBE443000739D6B /* Superhero App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F401154A2FBE443100739D6B /* Build configuration list for PBXNativeTarget "Superhero App" */;
+			buildPhases = (
+				F40115642FBE443100739D6B /* Generate Secrets.swift */,
+				F40115232FBE443000739D6B /* Sources */,
+				F40115242FBE443000739D6B /* Frameworks */,
+				F40115252FBE443000739D6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F40115292FBE443000739D6B /* Superhero App */,
+			);
+			name = "Superhero App";
+			packageProductDependencies = (
+			);
+			productName = "Superhero App";
+			productReference = F40115272FBE443000739D6B /* Superhero App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F40115352FBE443100739D6B /* Superhero AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F401154D2FBE443100739D6B /* Build configuration list for PBXNativeTarget "Superhero AppTests" */;
+			buildPhases = (
+				F40115322FBE443100739D6B /* Sources */,
+				F40115332FBE443100739D6B /* Frameworks */,
+				F40115342FBE443100739D6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F40115382FBE443100739D6B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F40115392FBE443100739D6B /* Superhero AppTests */,
+			);
+			name = "Superhero AppTests";
+			packageProductDependencies = (
+			);
+			productName = "Superhero AppTests";
+			productReference = F40115362FBE443100739D6B /* Superhero AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F401153F2FBE443100739D6B /* Superhero AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F40115502FBE443100739D6B /* Build configuration list for PBXNativeTarget "Superhero AppUITests" */;
+			buildPhases = (
+				F401153C2FBE443100739D6B /* Sources */,
+				F401153D2FBE443100739D6B /* Frameworks */,
+				F401153E2FBE443100739D6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F40115422FBE443100739D6B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F40115432FBE443100739D6B /* Superhero AppUITests */,
+			);
+			name = "Superhero AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "Superhero AppUITests";
+			productReference = F40115402FBE443100739D6B /* Superhero AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F401151F2FBE443000739D6B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					F40115262FBE443000739D6B = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					F40115352FBE443100739D6B = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = F40115262FBE443000739D6B;
+					};
+					F401153F2FBE443100739D6B = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = F40115262FBE443000739D6B;
+					};
+				};
+			};
+			buildConfigurationList = F40115222FBE443000739D6B /* Build configuration list for PBXProject "Superhero App" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F401151E2FBE443000739D6B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F40115282FBE443000739D6B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F40115262FBE443000739D6B /* Superhero App */,
+				F40115352FBE443100739D6B /* Superhero AppTests */,
+				F401153F2FBE443100739D6B /* Superhero AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F40115252FBE443000739D6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F40115342FBE443100739D6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F401153E2FBE443100739D6B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		F40115642FBE443100739D6B /* Generate Secrets.swift */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/Config/Secrets.xcconfig",
+			);
+			name = "Generate Secrets.swift";
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/GeneratedSecrets.swift",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nSECRETS_XCCONFIG=\"${SRCROOT}/Config/Secrets.xcconfig\"\nOUTPUT=\"${DERIVED_FILE_DIR}/GeneratedSecrets.swift\"\n\nif [ ! -f \"${SECRETS_XCCONFIG}\" ]; then\n  echo \"error: Config/Secrets.xcconfig not found. Copy Config/Secrets.xcconfig.example or run Scripts/generate-secrets-xcconfig.sh\" >&2\n  exit 1\nfi\n\nTOKEN=$(grep '^SUPERHERO_API_TOKEN' \"${SECRETS_XCCONFIG}\" | sed 's/^[^=]*=[[:space:]]*//' | tr -d '\\r')\n\nif [ -z \"${TOKEN}\" ] || [ \"${TOKEN}\" = \"your_token_here\" ]; then\n  echo \"error: Set SUPERHERO_API_TOKEN in Config/Secrets.xcconfig\" >&2\n  exit 1\nfi\n\nprintf '%s\\n' \\\n  '// Generated at build time from Config/Secrets.xcconfig — do not edit' \\\n  'enum GeneratedSecrets {' \\\n  \"    static let superheroApiToken = \\\"${TOKEN}\\\"\" \\\n  '}' \\\n  > \"${OUTPUT}\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F40115232FBE443000739D6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F40115652FBE443100739D6B /* GeneratedSecrets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F40115322FBE443100739D6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F401153C2FBE443100739D6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F40115382FBE443100739D6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F40115262FBE443000739D6B /* Superhero App */;
+			targetProxy = F40115372FBE443100739D6B /* PBXContainerItemProxy */;
+		};
+		F40115422FBE443100739D6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F40115262FBE443000739D6B /* Superhero App */;
+			targetProxy = F40115412FBE443100739D6B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F40115482FBE443100739D6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F40115602FBE443100739D6B /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = YN3MUC55JX;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F40115492FBE443100739D6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F40115602FBE443100739D6B /* Shared.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = YN3MUC55JX;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F401154B2FBE443100739D6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F40115602FBE443100739D6B /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YN3MUC55JX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Superhero-App-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pe.ripc.Superhero-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F401154C2FBE443100739D6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F40115602FBE443100739D6B /* Shared.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YN3MUC55JX;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Superhero-App-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pe.ripc.Superhero-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F401154E2FBE443100739D6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YN3MUC55JX;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pe.ripc.Superhero-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Superhero App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Superhero App";
+			};
+			name = Debug;
+		};
+		F401154F2FBE443100739D6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YN3MUC55JX;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pe.ripc.Superhero-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Superhero App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Superhero App";
+			};
+			name = Release;
+		};
+		F40115512FBE443100739D6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YN3MUC55JX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pe.ripc.Superhero-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Superhero App";
+			};
+			name = Debug;
+		};
+		F40115522FBE443100739D6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YN3MUC55JX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "pe.ripc.Superhero-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Superhero App";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F40115222FBE443000739D6B /* Build configuration list for PBXProject "Superhero App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F40115482FBE443100739D6B /* Debug */,
+				F40115492FBE443100739D6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F401154A2FBE443100739D6B /* Build configuration list for PBXNativeTarget "Superhero App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F401154B2FBE443100739D6B /* Debug */,
+				F401154C2FBE443100739D6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F401154D2FBE443100739D6B /* Build configuration list for PBXNativeTarget "Superhero AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F401154E2FBE443100739D6B /* Debug */,
+				F401154F2FBE443100739D6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F40115502FBE443100739D6B /* Build configuration list for PBXNativeTarget "Superhero AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F40115512FBE443100739D6B /* Debug */,
+				F40115522FBE443100739D6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F401151F2FBE443000739D6B /* Project object */;
+}

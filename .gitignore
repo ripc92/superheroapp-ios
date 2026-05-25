@@ -1,0 +1,2 @@
+# Local API keys (copy Secrets.xcconfig.example or use Scripts/generate-secrets-xcconfig.sh)
+Config/Secrets.xcconfig
